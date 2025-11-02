@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coder Buddy - Start Here</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 800px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        
+        .step {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            text-align: left;
+        }
+        
+        .step h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .code {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            overflow-x: auto;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            margin: 10px;
+            transition: transform 0.2s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border-left-color: #ffc107;
+            color: #856404;
+        }
+        
+        .success {
+            background: #d4edda;
+            border-left-color: #28a745;
+            color: #155724;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .feature {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        
+        .feature-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛠️ Coder Buddy</h1>
+        <p class="subtitle">AI-Powered Project Generator with Web Interface</p>
+        
+        <div class="step warning">
+            <h3>⚠️ Before You Start</h3>
+            <p>The backend server must be running for the web interface to work.</p>
+        </div>
+        
+        <div class="step">
+            <h3>📋 Step 1: Open PowerShell in this directory</h3>
+            <p>Right-click in the coder-buddy folder and select "Open in Terminal"</p>
+        </div>
+        
+        <div class="step">
+            <h3>🔧 Step 2: Activate Virtual Environment</h3>
+            <div class="code">.\.venv\Scripts\Activate.ps1</div>
+        </div>
+        
+        <div class="step">
+            <h3>🚀 Step 3: Start the Backend Server</h3>
+            <div class="code">python server.py</div>
+            <p style="margin-top: 10px; color: #666;">Wait for "Server running on http://localhost:5000"</p>
+        </div>
+        
+        <div class="step success">
+            <h3>✅ Step 4: Open the Web Interface</h3>
+            <p>Once the server is running, click the button below:</p>
+            <a href="frontend/index.html" class="btn">🌐 Open Coder Buddy</a>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">📊</div>
+                <strong>Real-time Progress</strong>
+                <p>Watch agents work</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📁</div>
+                <strong>File Browser</strong>
+                <p>Explore generated code</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🚀</div>
+                <strong>Auto Preview</strong>
+                <p>See results instantly</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎨</div>
+                <strong>Modern UI</strong>
+                <p>Beautiful interface</p>
+            </div>
+        </div>
+        
+        <div class="step">
+            <h3>📖 Need Help?</h3>
+            <p>Check out <code>QUICK_START.md</code> for detailed instructions</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coder Buddy - AI Project Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛠️ Coder Buddy</h1>
+            <p class="subtitle">AI-Powered Project Generator</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Input Section -->
+            <div class="section input-section">
+                <h2>📝 Your Project Idea</h2>
+                <textarea id="userPrompt" placeholder="Describe your project... (e.g., Create a modern todo app with HTML, CSS, and JavaScript)" rows="4"></textarea>
+                <button id="generateBtn" class="primary-btn">
+                    <span class="btn-text">Generate Project</span>
+                    <span class="loader" style="display: none;"></span>
+                </button>
+            </div>
+
+            <!-- Status Section -->
+            <div class="status-section" id="statusSection" style="display: none;">
+                <div class="status-item" id="plannerStatus">
+                    <div class="status-icon">⏳</div>
+                    <div class="status-content">
+                        <h3>Planner Agent</h3>
+                        <p>Waiting...</p>
+                    </div>
+                </div>
+                <div class="status-item" id="architectStatus">
+                    <div class="status-icon">⏳</div>
+                    <div class="status-content">
+                        <h3>Architect Agent</h3>
+                        <p>Waiting...</p>
+                    </div>
+                </div>
+                <div class="status-item" id="coderStatus">
+                    <div class="status-icon">⏳</div>
+                    <div class="status-content">
+                        <h3>Coder Agent</h3>
+                        <p>Waiting...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plan Output -->
+            <div class="section output-section" id="planSection" style="display: none;">
+                <h2>📋 Project Plan</h2>
+                <div class="output-content" id="planOutput"></div>
+            </div>
+
+            <!-- Architect Output -->
+            <div class="section output-section" id="architectSection" style="display: none;">
+                <h2>🏗️ Architecture & Tasks</h2>
+                <div class="output-content" id="architectOutput"></div>
+            </div>
+
+            <!-- Files Generated -->
+            <div class="section output-section" id="filesSection" style="display: none;">
+                <h2>📁 Generated Files</h2>
+                <div class="files-list" id="filesList"></div>
+            </div>
+
+            <!-- Preview Section -->
+            <div class="section preview-section" id="previewSection" style="display: none;">
+                <h2>🚀 Live Preview</h2>
+                <div class="preview-controls">
+                    <button id="refreshPreview" class="secondary-btn">🔄 Refresh</button>
+                    <button id="openNewTab" class="secondary-btn">🔗 Open in New Tab</button>
+                </div>
+                <div class="preview-container">
+                    <iframe id="previewFrame" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
